@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>LSMinimumSystemVersion</key>
+	<string>$(MACOSX_DEPLOYMENT_TARGET)</string>
+	<key>NSExtension</key>
+	<dict>
+		<key>NSExtensionAttributes</key>
+		<dict>
+			<key>XCSourceEditorCommandDefinitions</key>
+			<array>
+				<dict>
+					<key>XCSourceEditorCommandClassName</key>
+					<string>ViewProblemCommand</string>
+					<key>XCSourceEditorCommandIdentifier</key>
+					<string>cc.rencheng.leetcodeforxcode.extension.viewProblem</string>
+					<key>XCSourceEditorCommandName</key>
+					<string>查看题目描述</string>
+				</dict>
+				<dict>
+					<key>XCSourceEditorCommandClassName</key>
+					<string>RunTestCommand</string>
+					<key>XCSourceEditorCommandIdentifier</key>
+					<string>cc.rencheng.leetcodeforxcode.extension.runTest</string>
+					<key>XCSourceEditorCommandName</key>
+					<string>运行测试用例</string>
+				</dict>
+				<dict>
+					<key>XCSourceEditorCommandClassName</key>
+					<string>SubmitCodeCommand</string>
+					<key>XCSourceEditorCommandIdentifier</key>
+					<string>cc.rencheng.leetcodeforxcode.extension.submit</string>
+					<key>XCSourceEditorCommandName</key>
+					<string>提交代码</string>
+				</dict>
+			</array>
+			<key>XCSourceEditorExtensionPrincipalClass</key>
+			<string>SourceEditorExtension</string>
+		</dict>
+		<key>NSExtensionPointIdentifier</key>
+		<string>com.apple.dt.Xcode.extension.source-editor</string>
+	</dict>
+</dict>
+</plist>
